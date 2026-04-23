@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+    <style>
+        /* Basic Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        /* Container styling */
+        .profile-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        /* Header / Banner styling */
+        .profile-header {
+            background-color: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .profile-pic {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid #fff;
+            object-fit: cover;
+            margin-bottom: 15px;
+            background-color: #ddd; /* Placeholder color if image fails */
+        }
+
+        .profile-header h1 {
+            font-size: 28px;
+            margin-bottom: 5px;
+        }
+
+        .profile-header p {
+            font-size: 16px;
+            color: #bdc3c7;
+        }
+
+        /* Body sections */
+        .profile-body {
+            padding: 30px;
+        }
+
+        .section-title {
+            font-size: 20px;
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+            margin-top: 25px;
+        }
+
+        .section-title:first-child {
+            margin-top: 0;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .info-item strong {
+            display: block;
+            color: #7f8c8d;
+            font-size: 14px;
+        }
+
+        .skills-list {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skills-list li {
+            background: #ecf0f1;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 14px;
+            color: #2c3e50;
+        }
+
+        /* Contact Section */
+        .contact-info a {
+            color: #3498db;
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-container">
+        <header class="profile-header">
+            <img src="https://via.placeholder.com/150" alt="Student Profile Picture" class="profile-pic">
+            <h1>Alex Johnson</h1>
+            <p>Computer Science Undergraduate</p>
+        </header>
+
+        <main class="profile-body">
+            
+            <h2 class="section-title">About Me</h2>
+            <p>
+                I am a highly motivated third-year Computer Science student with a passion for web development and software engineering. I enjoy solving complex problems, learning new programming languages, and building applications that are user-friendly and efficient.
+            </p>
+
+            <h2 class="section-title">Academic Information</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <strong>University</strong>
+                    State University of Technology
+                </div>
+                <div class="info-item">
+                    <strong>Major</strong>
+                    B.S. Computer Science
+                </div>
+                <div class="info-item">
+                    <strong>Expected Graduation</strong>
+                    May 2027
+                </div>
+                <div class="info-item">
+                    <strong>Current GPA</strong>
+                    3.8 / 4.0
+                </div>
+            </div>
+
+            <h2 class="section-title">Skills & Technologies</h2>
+            <ul class="skills-list">
+                <li>HTML5 / CSS3</li>
+                <li>JavaScript</li>
+                <li>Python</li>
+                <li>Java</li>
+                <li>SQL</li>
+                <li>Git & GitHub</li>
+            </ul>
+
+            <h2 class="section-title">Contact</h2>
+            <div class="info-grid contact-info">
+                <div class="info-item">
+                    <strong>Email</strong>
+                    <a href="mailto:alex.johnson@example.com">alex.johnson@example.com</a>
+                </div>
+                <div class="info-item">
+                    <strong>LinkedIn</strong>
+                    <a href="#" target="_blank">linkedin.com/in/alexjohnson</a>
+                </div>
+                <div class="info-item">
+                    <strong>Portfolio/GitHub</strong>
+                    <a href="#" target="_blank">github.com/alexj</a>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
